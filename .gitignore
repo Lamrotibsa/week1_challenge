@@ -1,34 +1,51 @@
-# Data files - DO NOT PUSH LARGE FILES
-data/raw/
-data/processed/
+
+data/
 *.csv
 *.pkl
 *.feather
 *.parquet
+*.h5
+*.hdf5
+*.xlsx
+*.xls
 
-# Jupyter notebooks checkpoints
+# Jupyter 
 .ipynb_checkpoints/
-*.ipynb_checkpoints/
+*.ipynb_checkpoints*
 
-# Python cache
+# Python
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
 
-# Environment variables
-.env
-.env.local
-
-# IDE files
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS files
+# OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 
 # Large files
 *.zip
 *.tar.gz
+*.7z
+
+# Git LFS - prevent any LFS usage
+*.git*
+
+# Then type EOL on its own line and press Enter:
