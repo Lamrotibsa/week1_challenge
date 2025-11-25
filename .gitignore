@@ -1,3 +1,34 @@
-data/raw/raw_analyst_ratings.csv
+# Data files - DO NOT PUSH LARGE FILES
+data/raw/
+data/processed/
 *.csv
-*.csv
+*.pkl
+*.feather
+*.parquet
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files
+*.zip
+*.tar.gz
